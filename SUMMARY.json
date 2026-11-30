@@ -1,13 +1,13 @@
 {
-  "version": "2026-11-23-v1",
-  "generated_at_asia_shanghai": "2026-11-23",
-  "entry_count": 49,
+  "version": "2026-11-30-v1",
+  "generated_at_asia_shanghai": "2026-11-30",
+  "entry_count": 57,
   "categories": {
-    "AI Agent / Skills": 5,
+    "AI Agent / Skills": 7,
     "MCP 与连接器": 7,
     "自动化与爬虫": 8,
-    "电商与运营": 11,
-    "内容与图片": 7,
+    "电商与运营": 12,
+    "内容与图片": 12,
     "通用效率": 3,
     "线下门店": 8
   },
@@ -346,7 +346,7 @@
       "stars": 796,
       "category": "AI Agent / Skills",
       "one_liner": "32 个免费营销 Agent 技能（调研、定位、文案、落地页、SEO/AI 搜索、广告、邮件与内容，另含本地商家包），无需付费工具，MIT。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "congminh1254/shopee-sdk",
@@ -354,7 +354,7 @@
       "stars": 239,
       "category": "电商与运营",
       "one_liner": "轻量 TypeScript SDK，对接 Shopee Open API v2：自动签名、可插拔 Token 存储，文档称覆盖全部端点。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "40RTY-ai/shopify-admin-skills",
@@ -362,7 +362,7 @@
       "stars": 205,
       "category": "电商与运营",
       "one_liner": "社区维护的 Shopify 店铺运营 Agent 技能：116 个技能覆盖 11 类，另有 21 个定时例程盯库存、履约、财务与客户健康。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "Weaverse/shopify-hydrogen-skills",
@@ -370,7 +370,7 @@
       "stars": 98,
       "category": "电商与运营",
       "one_liner": "面向 Shopify Hydrogen 店面开发、维护与升级的 Agent 技能，适配 Claude Code、Cursor、Copilot 等（对齐 Hydrogen 2026.10）。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "chattermate/chattermate.chat",
@@ -378,7 +378,7 @@
       "stars": 176,
       "category": "电商与运营",
       "one_liner": "可自托管的开源 AI 客服（支持人工接管），打通网页、WhatsApp、Instagram、Messenger、Slack、邮件，并支持 MCP 与自带模型。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "noique/cross-border-ecommerce-skills",
@@ -386,7 +386,7 @@
       "stars": 103,
       "category": "电商与运营",
       "one_liner": "58 个跨境电商/DTC Agent 技能（中英），覆盖选品、Listing、广告、财务、红人与 VOC；事实标注来源并设证据闸，避免编造数据。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "xixihhhh/clipforge",
@@ -394,7 +394,7 @@
       "stars": 1380,
       "category": "内容与图片",
       "one_liner": "开源 AI 带货短视频工具（原「带货剪手」）：一张商品图自动提炼卖点、写种草脚本、锁定原图不变形并配音字幕，可发多平台。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "diego3g/craft",
@@ -402,6 +402,70 @@
       "stars": 419,
       "category": "内容与图片",
       "one_liner": "面向 AI Agent 的设计技能：先写设计简报，再按设计系统产出含各种状态的界面并做评审，支持 Figma 或 HTML。",
+      "is_new": false
+    },
+    {
+      "name": "UnderleveledBuilder/awesome-social-media-skills",
+      "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
+      "stars": 346,
+      "category": "AI Agent / Skills",
+      "one_liner": "自媒体运营 Agent Skill 精选目录，覆盖小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布与数据。",
+      "is_new": true
+    },
+    {
+      "name": "mankidev/antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "stars": 1015,
+      "category": "AI Agent / Skills",
+      "one_liner": "创意向 Agent Skill：先让模型写出最平均的第一选择，再按项目理由刻意偏离，用于命名、点子、海报与界面。",
+      "is_new": true
+    },
+    {
+      "name": "zarockfat/zgg-find-ecommerce-skills",
+      "url": "https://github.com/zarockfat/zgg-find-ecommerce-skills",
+      "stars": 195,
+      "category": "电商与运营",
+      "one_liner": "电商 AI Skill 导航：按平台与需求检索开源技能，收录约 245 个技能、覆盖 Amazon、TikTok Shop、Shopee、Shopify 等 28 个平台，并带本地可视化网页。",
+      "is_new": true
+    },
+    {
+      "name": "threerocks/article2media",
+      "url": "https://github.com/threerocks/article2media",
+      "stars": 597,
+      "category": "内容与图片",
+      "one_liner": "把一篇文章或一条视频（抖音 / B 站 / YouTube 可先转逐字稿）做成小红书图文、杂志长图、公众号排版和本地 AI 配音口播短视频的开源 Skill，带自动验收。",
+      "is_new": true
+    },
+    {
+      "name": "CzzzzzzJ/mdldm-maitian",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "stars": 2448,
+      "category": "内容与图片",
+      "one_liner": "开源自媒体发布工作台：一期内容分发到 B 站 / 抖音 / 小红书 / 视频号 / YouTube / X 等，含数据大屏与飞书通知；用本机已登录浏览器操作，不保存平台密码。",
+      "is_new": true
+    },
+    {
+      "name": "omnimux-ai/omnimux-client",
+      "url": "https://github.com/omnimux-ai/omnimux-client",
+      "stars": 153,
+      "category": "内容与图片",
+      "one_liner": "开源本地 AI 电商带货与 UGC 短视频工作台（macOS/Windows），含数字人资产库、多模态画布与多轨剪辑，可与 Agent 协同编辑。",
+      "is_new": true
+    },
+    {
+      "name": "blotato/contentskills",
+      "url": "https://github.com/blotato/contentskills",
+      "stars": 311,
+      "category": "内容与图片",
+      "one_liner": "面向 Agent 的内容技能包：写脚本、做/剪视频、百余种主题与特效，以及社媒发布与私信自动化；本地仪表盘审批分镜。",
+      "is_new": true
+    },
+    {
+      "name": "oil-oil/oil-slide",
+      "url": "https://github.com/oil-oil/oil-slide",
+      "stars": 124,
+      "category": "内容与图片",
+      "one_liner": "给 Agent 用的演示文稿 Skill：先出整套设计稿，再生成可改字的 HTML 幻灯片或原生 PPTX，也支持 3:4 小红书图文。",
       "is_new": true
     }
   ]

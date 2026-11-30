@@ -18,7 +18,7 @@
 - 每周一约 09:00（Asia/Shanghai）例行更新
 - 用户说「更新开源清单」时可立刻刷新
 
-**第一版条目数**：25 · **当前条目数**：49（🆕 = 本周新增）
+**第一版条目数**：25 · **当前条目数**：57（🆕 = 本周新增）
 
 ## 目录
 
@@ -60,12 +60,27 @@
 - **星标**：60,581
 - **近况**：最近推送 2026-11-12（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-11T17:49:23Z）
 
-### 🆕 [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills)
+### [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills)
 
 - **一句话**：32 个免费营销 Agent 技能（调研、定位、文案、落地页、SEO/AI 搜索、广告、邮件与内容，另含本地商家包），无需付费工具，MIT。
 - **适合场景**：独立站/店铺的获客与内容营销、SEO 与广告素材；可用 `npx skills add` 安装
 - **星标**：796
 - **近况**：最近推送 2026-11-18（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-17T22:53:58Z）
+
+
+### 🆕 [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills)
+
+- **一句话**：自媒体运营 Agent Skill 精选目录，覆盖小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布与数据。
+- **适合场景**：按平台检索可复用的内容运营技能包，给 Claude Code / Codex / 豆包等智能体扩充自媒体能力（CC0）
+- **星标**：346
+- **近况**：最近推送 2026-11-24（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-23T17:18:56Z）
+
+### 🆕 [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm)
+
+- **一句话**：创意向 Agent Skill：先让模型写出最平均的第一选择，再按项目理由刻意偏离，用于命名、点子、海报与界面。
+- **适合场景**：店铺视觉、海报、品牌命名与落地页，想避开千篇一律的 AI 风格时；可用 `npx skills add` 安装（MIT）
+- **星标**：1,015
+- **近况**：最近推送 2026-11-26（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-26T08:55:26Z）
 
 ## MCP 与连接器
 
@@ -220,40 +235,48 @@
 - **星标**：870
 - **近况**：最近推送 2026-11-11（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-11T03:42:47Z）
 
-### 🆕 [congminh1254/shopee-sdk](https://github.com/congminh1254/shopee-sdk)
+### [congminh1254/shopee-sdk](https://github.com/congminh1254/shopee-sdk)
 
 - **一句话**：轻量 TypeScript SDK，对接 Shopee Open API v2：自动签名、可插拔 Token 存储，文档称覆盖全部端点。
 - **适合场景**：Shopee 东南亚店铺的订单、商品等接口对接与卖家工具后端
 - **星标**：239
 - **近况**：最近推送 2026-11-18（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-17T17:08:48Z）
 
-### 🆕 [40RTY-ai/shopify-admin-skills](https://github.com/40RTY-ai/shopify-admin-skills)
+### [40RTY-ai/shopify-admin-skills](https://github.com/40RTY-ai/shopify-admin-skills)
 
 - **一句话**：社区维护的 Shopify 店铺运营 Agent 技能：116 个技能覆盖 11 类，另有 21 个定时例程盯库存、履约、财务与客户健康。
 - **适合场景**：用 Claude Code / Cursor 等助手做 Shopify 日常运营、报表与异常巡检
 - **星标**：205
 - **近况**：最近推送 2026-10-27（Asia/Shanghai，来自 GitHub `pushed_at` 2026-10-26T16:43:21Z）
 
-### 🆕 [Weaverse/shopify-hydrogen-skills](https://github.com/Weaverse/shopify-hydrogen-skills)
+### [Weaverse/shopify-hydrogen-skills](https://github.com/Weaverse/shopify-hydrogen-skills)
 
 - **一句话**：面向 Shopify Hydrogen 店面开发、维护与升级的 Agent 技能，适配 Claude Code、Cursor、Copilot 等（对齐 Hydrogen 2026.10）。
 - **适合场景**：用 AI 助理搭建或改版 Hydrogen 独立站、做版本升级
 - **星标**：98
 - **近况**：最近推送 2026-11-21（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-21T06:05:15Z）
 
-### 🆕 [chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)
+### [chattermate/chattermate.chat](https://github.com/chattermate/chattermate.chat)
 
 - **一句话**：可自托管的开源 AI 客服（支持人工接管），打通网页、WhatsApp、Instagram、Messenger、Slack、邮件，并支持 MCP 与自带模型。
 - **适合场景**：店铺/独立站客服自动化、多渠道收件箱、知识库问答（Apache-2.0）
 - **星标**：176
 - **近况**：最近推送 2026-11-22（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-22T02:31:46Z）
 
-### 🆕 [noique/cross-border-ecommerce-skills](https://github.com/noique/cross-border-ecommerce-skills)
+### [noique/cross-border-ecommerce-skills](https://github.com/noique/cross-border-ecommerce-skills)
 
 - **一句话**：58 个跨境电商/DTC Agent 技能（中英），覆盖选品、Listing、广告、财务、红人与 VOC；事实标注来源并设证据闸，避免编造数据。
 - **适合场景**：品牌出海与亚马逊/独立站运营辅助；数据不足时会明确提示，而不是编数字
 - **星标**：103
 - **近况**：最近推送 2026-08-02（Asia/Shanghai，来自 GitHub `pushed_at` 2026-08-01T20:16:06Z）
+
+
+### 🆕 [zarockfat/zgg-find-ecommerce-skills](https://github.com/zarockfat/zgg-find-ecommerce-skills)
+
+- **一句话**：电商 AI Skill 导航：按平台与需求检索开源技能，收录约 245 个技能、覆盖 Amazon、TikTok Shop、Shopee、Shopify 等 28 个平台，并带本地可视化网页。
+- **适合场景**：选品、文案、主图、达人、广告等不知道该装哪个技能时，先查找并核对费用与安装条件（MIT）
+- **星标**：195
+- **近况**：最近推送 2026-11-21（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-20T18:47:45Z）
 
 ## 内容与图片
 
@@ -292,19 +315,55 @@
 - **星标**：2,234
 - **近况**：最近推送 2026-10-20（Asia/Shanghai，来自 GitHub `pushed_at` 2026-10-20T08:31:47Z）
 
-### 🆕 [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge)
+### [xixihhhh/clipforge](https://github.com/xixihhhh/clipforge)
 
 - **一句话**：开源 AI 带货短视频工具（原「带货剪手」）：一张商品图自动提炼卖点、写种草脚本、锁定原图不变形并配音字幕，可发多平台。
 - **适合场景**：抖音小店/快手/小红书/TikTok Shop 卖货短视频批量出片；可本地自部署（AGPL-3.0）
 - **星标**：1,380
 - **近况**：最近推送 2026-11-21（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-20T16:48:48Z）
 
-### 🆕 [diego3g/craft](https://github.com/diego3g/craft)
+### [diego3g/craft](https://github.com/diego3g/craft)
 
 - **一句话**：面向 AI Agent 的设计技能：先写设计简报，再按设计系统产出含各种状态的界面并做评审，支持 Figma 或 HTML。
 - **适合场景**：独立站/落地页与后台界面的设计稿、状态补全与设计走查
 - **星标**：419
 - **近况**：最近推送 2026-11-22（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-21T21:19:25Z）
+
+
+### 🆕 [threerocks/article2media](https://github.com/threerocks/article2media)
+
+- **一句话**：把一篇文章或一条视频（抖音 / B 站 / YouTube 可先转逐字稿）做成小红书图文、杂志长图、公众号排版和本地 AI 配音口播短视频的开源 Skill，带自动验收。
+- **适合场景**：内容二次分发、种草图文与口播短视频；需 Node.js 22 与 Chrome，MIT，零 npm 依赖
+- **星标**：597
+- **近况**：最近推送 2026-11-23（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-23T05:33:49Z）
+
+### 🆕 [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian)
+
+- **一句话**：开源自媒体发布工作台：一期内容分发到 B 站 / 抖音 / 小红书 / 视频号 / YouTube / X 等，含数据大屏与飞书通知；用本机已登录浏览器操作，不保存平台密码。
+- **适合场景**：多平台内容分发与播放/粉丝数据监控；国内平台通常只填写不代发布，需本机常开的 Mac/Windows（MIT）
+- **星标**：2,448
+- **近况**：最近推送 2026-11-28（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-28T15:19:47Z）
+
+### 🆕 [omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client)
+
+- **一句话**：开源本地 AI 电商带货与 UGC 短视频工作台（macOS/Windows），含数字人资产库、多模态画布与多轨剪辑，可与 Agent 协同编辑。
+- **适合场景**：商品广告片、UGC 带货短视频本地制作；AGPL-3.0 可自用，对外商用分发可能需商业许可，模型可用官方通道或自带 API Key
+- **星标**：153
+- **近况**：最近推送 2026-11-29（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-29T11:11:14Z）
+
+### 🆕 [blotato/contentskills](https://github.com/blotato/contentskills)
+
+- **一句话**：面向 Agent 的内容技能包：写脚本、做/剪视频、百余种主题与特效，以及社媒发布与私信自动化；本地仪表盘审批分镜。
+- **适合场景**：在 Claude Code / Cursor 等里做短视频与内容流水线；代码 AGPL-3.0，可选付费素材，社媒发布走 Blotato 服务
+- **星标**：311
+- **近况**：最近推送 2026-11-30（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-29T21:50:55Z）
+
+### 🆕 [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide)
+
+- **一句话**：给 Agent 用的演示文稿 Skill：先出整套设计稿，再生成可改字的 HTML 幻灯片或原生 PPTX，也支持 3:4 小红书图文。
+- **适合场景**：课程/发布会 PPT、小红书轮播图；可用 `npx skills add` 安装，另有网页版 slide.oiloil.org（MIT）
+- **星标**：124
+- **近况**：最近推送 2026-11-29（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-29T13:17:47Z）
 
 ## 通用效率
 
@@ -407,6 +466,12 @@
 - **近况**：最近推送 2026-11-11（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-11T12:11:41Z）
 
 ## 更新记录
+
+### 2026-11-30
+
+- 新增 8 条（标 🆕）：自媒体 Skill 精选目录、AntiAlgorithm 创意技能、张滚滚电商 Skill 导航、article2media 内容转分发、麦田多平台发布工作台、OmniMux 电商带货视频工作台、ContentSkills、Oil Slide 演示文稿/小红书图文。
+- 本批侧重：自媒体与内容二次分发、电商带货短视频、电商技能导航，以及避开模板化 AI 视觉的创意技能。
+- 数据来源：GitHub 搜索 + `repos` API + README 核对；星标与推送时间为 2026-11-30 快照。
 
 ### 2026-11-23
 
