@@ -1,13 +1,13 @@
 {
-  "version": "2026-11-30-v1",
-  "generated_at_asia_shanghai": "2026-11-30",
-  "entry_count": 57,
+  "version": "2026-12-07-v1",
+  "generated_at_asia_shanghai": "2026-12-07",
+  "entry_count": 65,
   "categories": {
     "AI Agent / Skills": 7,
-    "MCP 与连接器": 7,
+    "MCP 与连接器": 8,
     "自动化与爬虫": 8,
-    "电商与运营": 12,
-    "内容与图片": 12,
+    "电商与运营": 15,
+    "内容与图片": 16,
     "通用效率": 3,
     "线下门店": 8
   },
@@ -410,7 +410,7 @@
       "stars": 346,
       "category": "AI Agent / Skills",
       "one_liner": "自媒体运营 Agent Skill 精选目录，覆盖小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布与数据。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "mankidev/antialgorithm",
@@ -418,7 +418,7 @@
       "stars": 1015,
       "category": "AI Agent / Skills",
       "one_liner": "创意向 Agent Skill：先让模型写出最平均的第一选择，再按项目理由刻意偏离，用于命名、点子、海报与界面。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "zarockfat/zgg-find-ecommerce-skills",
@@ -426,7 +426,7 @@
       "stars": 195,
       "category": "电商与运营",
       "one_liner": "电商 AI Skill 导航：按平台与需求检索开源技能，收录约 245 个技能、覆盖 Amazon、TikTok Shop、Shopee、Shopify 等 28 个平台，并带本地可视化网页。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "threerocks/article2media",
@@ -434,7 +434,7 @@
       "stars": 597,
       "category": "内容与图片",
       "one_liner": "把一篇文章或一条视频（抖音 / B 站 / YouTube 可先转逐字稿）做成小红书图文、杂志长图、公众号排版和本地 AI 配音口播短视频的开源 Skill，带自动验收。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "CzzzzzzJ/mdldm-maitian",
@@ -442,7 +442,7 @@
       "stars": 2448,
       "category": "内容与图片",
       "one_liner": "开源自媒体发布工作台：一期内容分发到 B 站 / 抖音 / 小红书 / 视频号 / YouTube / X 等，含数据大屏与飞书通知；用本机已登录浏览器操作，不保存平台密码。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "omnimux-ai/omnimux-client",
@@ -450,7 +450,7 @@
       "stars": 153,
       "category": "内容与图片",
       "one_liner": "开源本地 AI 电商带货与 UGC 短视频工作台（macOS/Windows），含数字人资产库、多模态画布与多轨剪辑，可与 Agent 协同编辑。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "blotato/contentskills",
@@ -458,7 +458,7 @@
       "stars": 311,
       "category": "内容与图片",
       "one_liner": "面向 Agent 的内容技能包：写脚本、做/剪视频、百余种主题与特效，以及社媒发布与私信自动化；本地仪表盘审批分镜。",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "oil-oil/oil-slide",
@@ -466,6 +466,70 @@
       "stars": 124,
       "category": "内容与图片",
       "one_liner": "给 Agent 用的演示文稿 Skill：先出整套设计稿，再生成可改字的 HTML 幻灯片或原生 PPTX，也支持 3:4 小红书图文。",
+      "is_new": false
+    },
+    {
+      "name": "meka-im/google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "stars": 317,
+      "category": "MCP 与连接器",
+      "one_liner": "开源 Google Trends 替代方案（MIT）：给 Agent 用的 CLI 与本地 MCP，用 59 个 Google Ads 锚点校准每日搜索量。",
+      "is_new": true
+    },
+    {
+      "name": "xjli360/sealeap-ecommerce-skills",
+      "url": "https://github.com/xjli360/sealeap-ecommerce-skills",
+      "stars": 198,
+      "category": "电商与运营",
+      "one_liner": "198 个 MIT 许可的电商 Agent Skill，覆盖 Shopify、Etsy、eBay、TikTok Shop、Walmart、Mercado Libre、OZON、Wayfair 的选品、商品、内容、履约与广告工作流。",
+      "is_new": true
+    },
+    {
+      "name": "liangdabiao/amazon-sorftime-research-MCP-skill",
+      "url": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill",
+      "stars": 1398,
+      "category": "电商与运营",
+      "one_liner": "亚马逊选品与竞品分析技能集：Listing 穿透、品类选品、关键词、评论痛点，并可对接 Sorftime、Sif、西柚、卖家精灵等数据 MCP。",
+      "is_new": true
+    },
+    {
+      "name": "Boom-Vitt/claude-thai-business-skills",
+      "url": "https://github.com/Boom-Vitt/claude-thai-business-skills",
+      "stars": 22,
+      "category": "电商与运营",
+      "one_liner": "面向泰国 SME 的 12 个 Claude Code 商业咨询 Skill：分渠道定价（含 Shopee Mall / Lazada / TikTok Shop）、进口落地成本、KOL 预扣税、90 天现金流和渠道组合。",
+      "is_new": true
+    },
+    {
+      "name": "liangdabiao/ecom-details-image",
+      "url": "https://github.com/liangdabiao/ecom-details-image",
+      "stars": 2019,
+      "category": "内容与图片",
+      "one_liner": "面向 Claude Code / Codex / WorkBuddy 的电商视觉创作 Skill：输入产品图和需求，生成主图、详情页、社媒图与直播场景图的简报和提示词，也可直接出图。",
+      "is_new": true
+    },
+    {
+      "name": "xianyu110/ecommerce-image-skills",
+      "url": "https://github.com/xianyu110/ecommerce-image-skills",
+      "stars": 217,
+      "category": "内容与图片",
+      "one_liner": "12 个电商出图 Agent Skill，覆盖 Amazon 白底主图 / A+、场景图、模特图、小红书封面、淘宝详情页等，面向 GPT Image 2.5。",
+      "is_new": true
+    },
+    {
+      "name": "xianyu110/ecommerce-video-skills",
+      "url": "https://github.com/xianyu110/ecommerce-video-skills",
+      "stars": 170,
+      "category": "内容与图片",
+      "one_liner": "13 个电商短视频 Agent Skill：一张商品图即可在本地做成带配音、字幕和 BGM 的 9:16 带货视频，无需云端视频 API。",
+      "is_new": true
+    },
+    {
+      "name": "alchaincyf/huashu-douyin-kit",
+      "url": "https://github.com/alchaincyf/huashu-douyin-kit",
+      "stars": 138,
+      "category": "内容与图片",
+      "one_liner": "基于抖音开放 CLI 的 Agent Skill（抖音百宝箱）：拆爆款、对标账号、热点简报、作品复盘；官方 CLI 能力收缩后改用已登录网页补位和视频理解。",
       "is_new": true
     }
   ]

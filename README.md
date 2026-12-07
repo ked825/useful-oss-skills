@@ -18,7 +18,7 @@
 - 每周一约 09:00（Asia/Shanghai）例行更新
 - 用户说「更新开源清单」时可立刻刷新
 
-**第一版条目数**：25 · **当前条目数**：57（🆕 = 本周新增）
+**第一版条目数**：25 · **当前条目数**：65（🆕 = 本周新增）
 
 ## 目录
 
@@ -68,14 +68,14 @@
 - **近况**：最近推送 2026-11-18（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-17T22:53:58Z）
 
 
-### 🆕 [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills)
+### [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills)
 
 - **一句话**：自媒体运营 Agent Skill 精选目录，覆盖小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布与数据。
 - **适合场景**：按平台检索可复用的内容运营技能包，给 Claude Code / Codex / 豆包等智能体扩充自媒体能力（CC0）
 - **星标**：346
 - **近况**：最近推送 2026-11-24（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-23T17:18:56Z）
 
-### 🆕 [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm)
+### [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm)
 
 - **一句话**：创意向 Agent Skill：先让模型写出最平均的第一选择，再按项目理由刻意偏离，用于命名、点子、海报与界面。
 - **适合场景**：店铺视觉、海报、品牌命名与落地页，想避开千篇一律的 AI 风格时；可用 `npx skills add` 安装（MIT）
@@ -132,6 +132,14 @@
 - **适合场景**：eBay 跨境店铺的商品上架、订单查询与营销自动化
 - **星标**：201
 - **近况**：最近推送 2026-11-15（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-15T14:30:43Z）
+
+
+### 🆕 [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent)
+
+- **一句话**：开源 Google Trends 替代方案（MIT）：给 Agent 用的 CLI 与本地 MCP，用 59 个 Google Ads 锚点校准每日搜索量。
+- **适合场景**：选品和 SEO 时看关键词趋势与搜索量；可用 `npx -y -p google-trends-for-agent gtfa`，或把 `gtfa-mcp` 加到 Claude Code / Cursor（需 Node.js 20+）
+- **星标**：317
+- **近况**：最近推送 2026-12-05（Asia/Shanghai，来自 GitHub `pushed_at` 2026-12-05T12:59:55Z）
 
 ## 自动化与爬虫
 
@@ -271,12 +279,34 @@
 - **近况**：最近推送 2026-08-02（Asia/Shanghai，来自 GitHub `pushed_at` 2026-08-01T20:16:06Z）
 
 
-### 🆕 [zarockfat/zgg-find-ecommerce-skills](https://github.com/zarockfat/zgg-find-ecommerce-skills)
+### [zarockfat/zgg-find-ecommerce-skills](https://github.com/zarockfat/zgg-find-ecommerce-skills)
 
 - **一句话**：电商 AI Skill 导航：按平台与需求检索开源技能，收录约 245 个技能、覆盖 Amazon、TikTok Shop、Shopee、Shopify 等 28 个平台，并带本地可视化网页。
 - **适合场景**：选品、文案、主图、达人、广告等不知道该装哪个技能时，先查找并核对费用与安装条件（MIT）
 - **星标**：195
 - **近况**：最近推送 2026-11-21（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-20T18:47:45Z）
+
+
+### 🆕 [xjli360/sealeap-ecommerce-skills](https://github.com/xjli360/sealeap-ecommerce-skills)
+
+- **一句话**：198 个 MIT 许可的电商 Agent Skill，覆盖 Shopify、Etsy、eBay、TikTok Shop、Walmart、Mercado Libre、OZON、Wayfair 的选品、商品、内容、履约与广告工作流。
+- **适合场景**：多平台运营任务（复制单个 Skill 文件夹即可，不必装全套）；OZON 模块需自行准备 MPstats 数据。与清单中的 Nexscope eCommerce-Skills 互补，并补充拉美、俄罗斯等平台
+- **星标**：198
+- **近况**：最近推送 2026-12-06（Asia/Shanghai，来自 GitHub `pushed_at` 2026-12-06T04:23:41Z）
+
+### 🆕 [liangdabiao/amazon-sorftime-research-MCP-skill](https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill)
+
+- **一句话**：亚马逊选品与竞品分析技能集：Listing 穿透、品类选品、关键词、评论痛点，并可对接 Sorftime、Sif、西柚、卖家精灵等数据 MCP。
+- **适合场景**：亚马逊调研、Listing 打造与 1688 寻源编排；完整数据能力通常需要上述第三方 MCP 的账号或 Key。GitHub 未标注许可证
+- **星标**：1,398
+- **近况**：最近推送 2026-11-30（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-30T00:51:10Z）
+
+### 🆕 [Boom-Vitt/claude-thai-business-skills](https://github.com/Boom-Vitt/claude-thai-business-skills)
+
+- **一句话**：面向泰国 SME 的 12 个 Claude Code 商业咨询 Skill：分渠道定价（含 Shopee Mall / Lazada / TikTok Shop）、进口落地成本、KOL 预扣税、90 天现金流和渠道组合。
+- **适合场景**：泰国站定价与利润测算、1688/Alibaba 进口落地成本（含 VAT 7% 与 FDA/TISI 提示）、达人合作税务；可用 `/plugin marketplace add Boom-Vitt/claude-thai-business-skills` 安装（MIT）。星标不多，但与泰国跨境经营强相关
+- **星标**：22
+- **近况**：最近推送 2026-10-22（Asia/Shanghai，来自 GitHub `pushed_at` 2026-10-22T13:06:29Z）
 
 ## 内容与图片
 
@@ -330,40 +360,69 @@
 - **近况**：最近推送 2026-11-22（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-21T21:19:25Z）
 
 
-### 🆕 [threerocks/article2media](https://github.com/threerocks/article2media)
+### [threerocks/article2media](https://github.com/threerocks/article2media)
 
 - **一句话**：把一篇文章或一条视频（抖音 / B 站 / YouTube 可先转逐字稿）做成小红书图文、杂志长图、公众号排版和本地 AI 配音口播短视频的开源 Skill，带自动验收。
 - **适合场景**：内容二次分发、种草图文与口播短视频；需 Node.js 22 与 Chrome，MIT，零 npm 依赖
 - **星标**：597
 - **近况**：最近推送 2026-11-23（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-23T05:33:49Z）
 
-### 🆕 [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian)
+### [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian)
 
 - **一句话**：开源自媒体发布工作台：一期内容分发到 B 站 / 抖音 / 小红书 / 视频号 / YouTube / X 等，含数据大屏与飞书通知；用本机已登录浏览器操作，不保存平台密码。
 - **适合场景**：多平台内容分发与播放/粉丝数据监控；国内平台通常只填写不代发布，需本机常开的 Mac/Windows（MIT）
 - **星标**：2,448
 - **近况**：最近推送 2026-11-28（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-28T15:19:47Z）
 
-### 🆕 [omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client)
+### [omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client)
 
 - **一句话**：开源本地 AI 电商带货与 UGC 短视频工作台（macOS/Windows），含数字人资产库、多模态画布与多轨剪辑，可与 Agent 协同编辑。
 - **适合场景**：商品广告片、UGC 带货短视频本地制作；AGPL-3.0 可自用，对外商用分发可能需商业许可，模型可用官方通道或自带 API Key
 - **星标**：153
 - **近况**：最近推送 2026-11-29（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-29T11:11:14Z）
 
-### 🆕 [blotato/contentskills](https://github.com/blotato/contentskills)
+### [blotato/contentskills](https://github.com/blotato/contentskills)
 
 - **一句话**：面向 Agent 的内容技能包：写脚本、做/剪视频、百余种主题与特效，以及社媒发布与私信自动化；本地仪表盘审批分镜。
 - **适合场景**：在 Claude Code / Cursor 等里做短视频与内容流水线；代码 AGPL-3.0，可选付费素材，社媒发布走 Blotato 服务
 - **星标**：311
 - **近况**：最近推送 2026-11-30（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-29T21:50:55Z）
 
-### 🆕 [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide)
+### [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide)
 
 - **一句话**：给 Agent 用的演示文稿 Skill：先出整套设计稿，再生成可改字的 HTML 幻灯片或原生 PPTX，也支持 3:4 小红书图文。
 - **适合场景**：课程/发布会 PPT、小红书轮播图；可用 `npx skills add` 安装，另有网页版 slide.oiloil.org（MIT）
 - **星标**：124
 - **近况**：最近推送 2026-11-29（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-29T13:17:47Z）
+
+
+### 🆕 [liangdabiao/ecom-details-image](https://github.com/liangdabiao/ecom-details-image)
+
+- **一句话**：面向 Claude Code / Codex / WorkBuddy 的电商视觉创作 Skill：输入产品图和需求，生成主图、详情页、社媒图与直播场景图的简报和提示词，也可直接出图。
+- **适合场景**：跨境/国内商品主图与详情页整套视觉（含 Campaign Style Lock 统一配色与风格）；出图需即梦 dreamina-canvas CLI（Seedream 5.5）或 apiz CLI（GPT-Image-2），未装 CLI 时仍可只出 Prompt。GitHub 未标注许可证
+- **星标**：2,019
+- **近况**：最近推送 2026-11-27（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-27T00:15:10Z）
+
+### 🆕 [xianyu110/ecommerce-image-skills](https://github.com/xianyu110/ecommerce-image-skills)
+
+- **一句话**：12 个电商出图 Agent Skill，覆盖 Amazon 白底主图 / A+、场景图、模特图、小红书封面、淘宝详情页等，面向 GPT Image 2.5。
+- **适合场景**：一张产品随手拍出多平台货架图；可用 `npx skills add xianyu110/ecommerce-image-skills` 安装（MIT），适配 Claude Code / Codex / Cursor
+- **星标**：217
+- **近况**：最近推送 2026-10-08（Asia/Shanghai，来自 GitHub `pushed_at` 2026-10-08T11:38:20Z）
+
+### 🆕 [xianyu110/ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills)
+
+- **一句话**：13 个电商短视频 Agent Skill：一张商品图即可在本地做成带配音、字幕和 BGM 的 9:16 带货视频，无需云端视频 API。
+- **适合场景**：抖音 / TikTok Shop / 视频号 / 小红书短视频；本地 ffmpeg + edge-tts 渲染，可用 `npx skills add xianyu110/ecommerce-video-skills` 安装（MIT）。与清单中的 ClipForge 互补（本仓库是可拆开安装的技能包）
+- **星标**：170
+- **近况**：最近推送 2026-10-05（Asia/Shanghai，来自 GitHub `pushed_at` 2026-10-05T14:13:51Z）
+
+### 🆕 [alchaincyf/huashu-douyin-kit](https://github.com/alchaincyf/huashu-douyin-kit)
+
+- **一句话**：基于抖音开放 CLI 的 Agent Skill（抖音百宝箱）：拆爆款、对标账号、热点简报、作品复盘；2026-12-05 起官方 CLI 能力收缩后，改用已登录网页补位和视频理解。
+- **适合场景**：分析抖音内容和账号、准备发布素材（发布会停在确认前）；需 douyin-open-cli 扫码登录，网页补位需浏览器能力，视频理解需火山方舟 API Key。不做批量刷评或自动营销（MIT）
+- **星标**：138
+- **近况**：最近推送 2026-12-05（Asia/Shanghai，来自 GitHub `pushed_at` 2026-12-05T08:59:50Z）
 
 ## 通用效率
 
@@ -466,6 +525,12 @@
 - **近况**：最近推送 2026-11-11（Asia/Shanghai，来自 GitHub `pushed_at` 2026-11-11T12:11:41Z）
 
 ## 更新记录
+
+### 2026-12-07
+
+- 新增 8 条（标 🆕）：电商视觉 Skill（ecom-details-image）、12 个电商出图技能、13 个电商短视频技能、抖音百宝箱、SeaLeap 八平台电商技能、亚马逊 Sorftime/卖家精灵调研技能、泰国 SME 商业技能、Google Trends Agent MCP。
+- 本批侧重：商品主图/详情与带货短视频技能包、TikTok Shop 等多平台运营技能、泰国站定价与落地成本，以及选品用的趋势/亚马逊调研工具。
+- 数据来源：GitHub 搜索 + `repos` API + README 核对；星标与推送时间为 2026-12-07 快照。
 
 ### 2026-11-30
 
